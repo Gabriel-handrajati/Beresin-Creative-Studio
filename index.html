@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Beresin Creative Studio</title>
+    <link rel="icon" href="assets/logo/mark.png" />
+    <link rel="stylesheet" href="css/studio.css" />
+    <script defer src="js/config.js"></script>
+    <script defer src="assets/icons.js"></script>
+    <script defer src="assets/fonts/outlines.js"></script>
+    <script defer src="assets/logo/vector.js"></script>
+    <script defer src="assets/illustrations/images.js"></script>
+    <script defer src="js/design.js"></script>
+    <script defer src="js/ui.js"></script>
+    <script defer src="js/editor.js"></script>
+    <script defer src="js/export.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <button class="identity" data-action="home" title="Beranda" aria-label="Beranda Beresin">
+        <img src="assets/logo/beresin.svg" alt="Beresin" /><span>Creative Studio</span>
+      </button>
+      <div class="filename">
+        <input id="title" aria-label="Nama desain" maxlength="65" value="Tips Belajar Efektif" /><button
+          data-i="pencil"
+          data-action="rename"
+          title="Ganti nama"
+        ></button>
+      </div>
+      <div class="actions">
+        <button class="btn figma" data-action="copy" title="Salin untuk Figma">
+          <svg width="15" height="21" viewBox="0 0 20 30" aria-hidden="true">
+            <path fill="#F24E1E" d="M5 0a5 5 0 000 10h5V0Z" />
+            <path fill="#FF7262" d="M10 0h5a5 5 0 010 10h-5Z" />
+            <path fill="#A259FF" d="M5 10a5 5 0 000 10h5V10Z" />
+            <circle fill="#1ABCFE" cx="15" cy="15" r="5" />
+            <path fill="#0ACF83" d="M5 20a5 5 0 105 5v-5Z" /></svg
+          ><span>Salin ke Figma</span>
+        </button>
+        <button class="btn primary" data-action="export">
+          <i data-i="download"></i>Unduh<i data-i="chevron-down"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <nav id="rail" aria-label="Alat desain"></nav>
+      <aside id="library"></aside>
+      <div id="workspace">
+        <div class="toolbar">
+          <div class="tools">
+            <button data-action="undo" title="Urungkan (Ctrl+Z)" data-i="undo-2"></button
+            ><button data-action="redo" title="Ulangi (Ctrl+Y)" data-i="redo-2"></button>
+          </div>
+          <button id="format" data-action="format"></button>
+          <div class="tools">
+            <button data-action="clonePage" data-i="copy-plus" title="Duplikat halaman"></button
+            ><button data-action="fullscreen" data-i="maximize" title="Pratinjau penuh"></button>
+          </div>
+        </div>
+        <div id="stage">
+          <div id="paper">
+            <div id="drawing"></div>
+            <div id="marks"></div>
+          </div>
+        </div>
+        <div id="bottom">
+          <div class="pages">
+            <button data-action="prev" data-i="chevron-left" title="Halaman sebelumnya"></button
+            ><button data-action="pages" id="pageCount"></button
+            ><button data-action="next" data-i="chevron-right" title="Halaman berikutnya"></button>
+          </div>
+          <div class="zoom">
+            <button data-action="minus" data-i="minus" title="Perkecil"></button
+            ><button data-action="fit" id="scale" title="Pas ke layar"></button
+            ><button data-action="plus" data-i="plus" title="Perbesar"></button
+            ><button data-action="fit" data-i="scan" title="Pas ke layar"></button>
+          </div>
+          <button class="btn mobileSet" data-action="settings">
+            <i data-i="sliders-horizontal"></i>Atur
+          </button>
+        </div>
+      </div>
+      <aside id="inspector"></aside>
+    </main>
+    <dialog id="modal" aria-label="Opsi editor"></dialog>
+    <div id="toast" role="status"></div>
+    <input type="file" hidden id="file" accept="image/jpeg,image/png,image/webp" multiple />
+    <noscript>Aktifkan JavaScript untuk membuka editor.</noscript>
+  </body>
+</html>
